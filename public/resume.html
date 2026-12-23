@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analysis | CareerBridge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="dashboard.html" class="brand">CareerBridge</a>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="careers.html">Careers</a>
+            <a href="opportunities.html">Opportunities</a>
+            <a href="progress.html">My Progress</a>
+            <a href="resume.html">Resume Analysis</a>
+            <button class="link-button" onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main class="page">
+
+        <h1>Resume Analysis</h1>
+
+        <p>
+            Upload your resume to identify your skills,
+            find missing skills and understand your career readiness.
+        </p>
+
+        <section class="content-card">
+
+            <h2>Upload Your Resume</h2>
+
+            <form id="resumeForm">
+
+                <label for="resume">
+                    Select Resume (PDF)
+                </label>
+
+                <input type="file"
+                       id="resume"
+                       name="resume"
+                       accept=".pdf,application/pdf"
+                       required>
+
+                <label for="careerTitle">
+                    Select Your Career Goal
+                </label>
+
+                <select id="careerTitle" name="careerTitle" required>
+                    <option value="">Select a career</option>
+                </select>
+
+                <button type="submit" class="button full" id="analyzeBtn">
+                    Analyze My Resume
+                </button>
+
+            </form>
+
+            <p id="message" class="message"></p>
+
+        </section>
+
+        <section id="resultSection" class="content-card" hidden>
+
+            <h2>Resume Analysis Results</h2>
+
+            <div class="stat-grid">
+
+                <div class="stat-card">
+                    <span>Job Match</span>
+                    <strong id="matchPercentage">0%</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Matched Skills</span>
+                    <strong id="matchedCount">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Missing Skills</span>
+                    <strong id="missingCount">0</strong>
+                </div>
+
+            </div>
+
+            <div class="progress-wrap">
+
+                <div class="progress-label">
+                    <strong>Career Readiness</strong>
+                    <span id="matchLabel">0%</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="matchBar" class="progress-bar"></div>
+                </div>
+
+            </div>
+
+            <h2>Matched Skills</h2>
+            <div id="matchedSkills"></div>
+
+            <h2>Missing Skills</h2>
+            <div id="missingSkills"></div>
+
+            <h2>Learning Recommendations</h2>
+            <div id="recommendations"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        CareerBridge - Build Your Future
+    </footer>
+
+    <script src="js/resume.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+const mongoose = require("mongoose");
+
+const progressSchema = new mongoose.Schema({
+  user: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
+  skill: { type: String, required: true },
+  completed: { type: Boolean, default: false }
+}, { timestamps: true });
+
+progressSchema.index({ user: 1, skill: 1 }, { unique: true });
+
+module.exports = mongoose.model("Progress", progressSchema);

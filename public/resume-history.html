@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Analysis History | CareerBridge</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="topbar">
+
+        <div class="brand">
+            CareerBridge
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="careers.html">Careers</a>
+            <a href="opportunities.html">Opportunities</a>
+            <a href="progress.html">My Progress</a>
+            <a href="resume.html">Resume Analysis</a>
+            <a href="resume-history.html">Analysis History</a>
+            <button class="button" onclick="logout()">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="page">
+
+        <h1>Resume Analysis History</h1>
+
+        <p>
+            View your previously analyzed resumes and track your career readiness.
+        </p>
+
+        <!-- History Message -->
+        <p id="historyMessage">
+            Loading your analysis history...
+        </p>
+
+        <!-- History Cards -->
+        <section id="historyContainer">
+        </section>
+
+    </main>
+
+    <script src="js/resume-history.js"></script>
+
+</body>
+
+</html>
